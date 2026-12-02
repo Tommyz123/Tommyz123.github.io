@@ -195,22 +195,27 @@
         </a>
       </div>
 
-      <!-- Built for my own use (no public demo) -->
+      <!-- Phone AI demo (video) -->
       <div class="max-w-2xl mt-20 mb-10">
-        <p class="gold-text font-medium mb-3 text-sm tracking-wide uppercase">Built for my own use</p>
-        <h3 class="font-display text-3xl md:text-4xl font-600 text-text mb-3">Not a demo — a tool I built for myself</h3>
-        <p class="text-muted text-lg">No public link, because it runs on a real phone line. Happy to walk you through it.</p>
+        <p class="gold-text font-medium mb-3 text-sm tracking-wide uppercase">Phone AI demo</p>
+        <h3 class="font-display text-3xl md:text-4xl font-600 text-text mb-3">An AI that answers the phone, then makes the call</h3>
+        <p class="text-muted text-lg">Two real phone calls from a test run, with captions. Under a minute.</p>
       </div>
-      <div class="grid md:grid-cols-3 gap-6">
+      <div class="grid md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-2 rounded-3xl overflow-hidden border hairline bg-surface">
+          <video class="w-full block" controls preload="metadata" playsinline poster="assets/phone-demo-poster.jpg">
+            <source src="assets/phone-demo.mp4" type="video/mp4">
+          </video>
+        </div>
         <div class="bg-surface p-8 rounded-3xl border hairline card-inset">
           <div class="w-12 h-12 rounded-2xl bg-gold/10 flex items-center justify-center mb-6">
             <svg class="w-6 h-6 gold-text" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
           </div>
-          <h3 class="font-display text-xl font-600 text-text mb-3">An AI that makes the phone call for you</h3>
-          <p class="text-muted text-sm leading-relaxed mb-5">Give it a short brief — ask a store's hours, place an order, cancel a booking — and it dials, talks like a person, gets through phone menus, waits on hold, and comes back with the answer. Every call is recorded and written down line by line. It stops at payment or identity questions; those stay with a human.</p>
+          <h3 class="font-display text-xl font-600 text-text mb-3">AI night assistant on a real phone line</h3>
+          <p class="text-muted text-sm leading-relaxed mb-5">A resident calls. The AI picks up, asks what is wrong, then places a second call to the nurse line and leaves the message, and tells the caller what happened. This is a daytime test of a night-line scenario: the caller is a stand-in and the nurse line is a test voicemail. Both phone calls are real recordings.</p>
           <div class="flex flex-wrap gap-2">
             <span class="px-2.5 py-1 rounded-full bg-ink text-muted text-xs border hairline">Twilio</span>
-            <span class="px-2.5 py-1 rounded-full bg-ink text-muted text-xs border hairline">Realtime voice AI</span>
+            <span class="px-2.5 py-1 rounded-full bg-ink text-muted text-xs border hairline">Voice agents</span>
             <span class="px-2.5 py-1 rounded-full bg-ink text-muted text-xs border hairline">Python</span>
           </div>
         </div>
